@@ -1,0 +1,2 @@
+[23-Mar-2018 04:50:23 UTC] PHP Fatal error:  Using $this when not in object context in /home/statusq/public_html/site/views/emailer/order-cancelled/index.php on line 2
+[23-Mar-2018 04:50:24 UTC] PHP Fatal error:  Using $this when not in object context in /home/statusq/public_html/site/views/emailer/order-cancelled/index.php on line 2
